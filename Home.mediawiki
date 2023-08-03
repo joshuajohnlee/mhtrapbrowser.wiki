@@ -1,8 +1,8 @@
 Welcome to the mhtrapbrowser wiki!
 
-This will be used to document diffent modules and functions that I'm creating in the MHTrapBrowser.
+This will be used to document different components and functions that I'm creating in the MHTrapBrowser.
 
-= Page modules =
+= Page components =
 
 * [[index.js]]
 * [[Home.js]]
