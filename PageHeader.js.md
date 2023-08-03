@@ -12,4 +12,5 @@ The page header components links to the four main pages of the app:
 Applicable styles include:
 
 Class `app-header` - for the containing div of the whole header.
+
 Class `nav-link` - styles the `a` element for each nav link.
