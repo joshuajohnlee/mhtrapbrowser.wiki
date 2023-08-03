@@ -1,4 +1,4 @@
-The page header components links to the four main pages of the app:
+The page header component links to the four main pages of the app:
 
 | Page Name | URL | Component Name |
 | --------- | --- | -------------- |
